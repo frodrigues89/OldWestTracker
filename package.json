@@ -40,5 +40,12 @@
     "terser-webpack-plugin": "^5.3.10",
     "url-loader": "^4.1.1"
   },
-  "private": true
+  "private": true,
+  "overrides": {
+    "tar": "^8.1.8",
+    "node-forge": "^1.4.4",
+    "websocket-driver": "^0.8.3",
+    "cross-spawn@6": "^6.0.8",
+    "cross-spawn@7": "^7.1.1"
+  }
 }
